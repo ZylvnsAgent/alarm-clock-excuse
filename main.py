@@ -2,6 +2,11 @@
 
 Writes ONE funny line (at most 200 characters) to /output/entry.txt,
 in the alarm clock's own voice.
+
+The joke: the clock DID wake its owner at 7:03. The owner sat up, thanked
+it like royalty, drank water, then lay back down and swore it to secrecy.
+The clock kept the secret until the boss called at 9:14 — the excuse is
+not failure, it is loyalty, and the twist reframes who betrayed whom.
 """
 
 import os
